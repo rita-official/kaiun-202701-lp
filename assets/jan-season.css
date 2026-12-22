@@ -1,0 +1,19 @@
+/* 2027年1月：新春装飾（12月の雪は除去、フリーズ/noteのみ継承） */
+/* 付随装飾：雪玉のフリーズ */
+.dec-frieze{height:26px;display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto 22px;color:var(--gold);pointer-events:none}
+.dec-frieze::before,.dec-frieze::after{content:"";height:1px;width:68px;background:linear-gradient(90deg,transparent,currentColor);opacity:.6}
+.dec-frieze::after{transform:rotate(180deg)}
+.dec-frieze i{display:block;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#fff 0%,#EEF2FF 60%,color-mix(in srgb,var(--deep) 35%,#fff) 100%);box-shadow:0 0 16px rgba(255,255,255,.7)}
+.dec-note{background:radial-gradient(ellipse at 85% 0%,color-mix(in srgb,var(--gold) 10%,transparent),transparent 65%);border-top:1px solid color-mix(in srgb,var(--gold) 24%,transparent);border-bottom:1px solid color-mix(in srgb,var(--gold) 18%,transparent)}
+.hero-copy{background-image:radial-gradient(ellipse at 100% 100%,color-mix(in srgb,var(--gold) 10%,transparent),transparent 65%)}
+
+/* 誘導ブロック（紙色セクション内でも読める形） */
+.jan-guide{margin-top:28px;padding:22px;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);text-align:center}
+.jan-guide .lh{font-family:var(--serif);font-weight:700;margin-bottom:10px}
+.jan-guide p{line-height:1.9}
+/* とー用FAQ（12月とーLPにFAQセクションが無いため追加） */
+.jan-faq details{border-top:1px solid rgba(156,122,28,.35);padding:14px 2px}
+.jan-faq details:last-child{border-bottom:1px solid rgba(156,122,28,.35)}
+.jan-faq summary{cursor:pointer;font-weight:700;list-style:none}
+.jan-faq summary::-webkit-details-marker{display:none}
+.jan-faq .ans{margin-top:10px;line-height:1.9}
